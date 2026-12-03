@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: process.env.GITHUB_ACTIONS ? '/slice-runner-2099/' : '/',
     plugins: [
       react(),
       tailwindcss(),

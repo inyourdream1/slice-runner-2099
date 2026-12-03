@@ -1,0 +1,6 @@
+{
+  "name": "SLICE RUNNER 2099",
+  "description": "A rainy cyberpunk 3D hover-vespa pizza delivery endless runner with neon rail grinding, thermal boost rings, and procedural synthwave audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

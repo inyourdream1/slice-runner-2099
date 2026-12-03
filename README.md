@@ -28,3 +28,8 @@ A rainy cyberpunk 3D hover-vespa pizza delivery endless runner built with React,
    ```bash
    npm run lint
    ```
+
+## License
+
+- **Source code** (`src/`): Licensed under the [MIT License](LICENSE).
+- **Game assets & branding** (`public/audio/`, `public/assets/`, and the `SLICE RUNNER 2099` title/assets): **All Rights Reserved**. You may not redistribute, resell, or republish the game's audio, visual assets, or packaged game without explicit permission.
